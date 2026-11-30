@@ -2,12 +2,6 @@
 
   <img src="Kaiju banner.jpg" width="100%" alt="Goku Ultra Instinct Banner" />
 
-  <h1>
-    <a href="https://git.io">
-      <img src="https://demolab.com..." alt="Typing SVG" />
-    </a>
-  </h1>
-
 ```markdown
 ![](https://komarev.com/ghpvc/?username=FlagrantBug)
 ```
@@ -40,14 +34,14 @@ special_moves:
     <td width="60%">
       <h3>⚔️ Current Quest Log</h3>
       <ul>
-        <li>🐉 <b>Gathering the Dragon Balls:</b> Mastering Python, C++, and R for high-frequency data and actuarial risk tables.</li>
+        <li>🐉 <b>Gathering the Dragon Balls:</b> Mastering Python, PowerBi, and Excel for high-frequency data and actuarial risk tables.</li>
         <li>🧱 <b>Beyond the Walls:</b> Exploring derivatives pricing, Black-Scholes, and mortality modeling.</li>
         <li>🍵 <b>Zen State:</b> Maintaining calm under market volatility and exam pressure.</li>
         <li>🚀 <b>Coming Soon:</b> Repositories currently incubating in the Hyperbolic Time Chamber. Stay tuned!</li>
       </ul>
     </td>
     <td width="40%" align="center">
-      <img src="https://giphy.com" width="100%" alt="Attack on Titan Survey Corps" />
+      <img src="Goku Banner.jpg" width="100%" alt="Attack on Titan Survey Corps" />
       <br/>
       <sub><i>"Dedicate your heart to the data!"</i></sub>
     </td>
