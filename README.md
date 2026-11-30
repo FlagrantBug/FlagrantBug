@@ -2,9 +2,10 @@
 
   <img src="Kaiju banner.jpg" width="100%" alt="Goku Ultra Instinct Banner" />
 
-```markdown
-![](https://komarev.com/ghpvc/?username=FlagrantBug)
-```
+
+![](https://komarev.com/ghpvc/?username=FlagrantBug&color=blueviolet)
+![](https://img.shields.io/badge/irony-is-brightgreen)
+![](https://img.shields.io/badge/just-hands-red)
 
   <br/>
 
@@ -14,12 +15,10 @@
 
 </div>
 
-<img src="https://githubusercontent.com" width="100%">
-
 ### 🧘‍♂️ The Zen Dojo (About Me)
 
 ```yaml
-name: "Your Name"
+name: "FlagrantBug"
 role: "Quantitative Finance & Actuarial Enthusiast"
 current_arc: "Building foundational models & sharpening mathematical blades"
 philosophy: "Find Zen in the noise; price the unpriceable."
@@ -48,14 +47,14 @@ special_moves:
   </tr>
 </table>
 
-<img src="https://githubusercontent.com" width="100%">
+<!--> <img src="" width="100%">
 
 ### 🛠️ Arsenal & Tech Stack
 
 <div align="center">
   
   **Languages & Core** <br/>
-  ![Python](https://shields.io)
+  ![Python](https://jsdelivr.net)
   ![C++](https://shields.io)
   ![R](https://shields.io)
   ![SQL](https://shields.io)
@@ -82,21 +81,4 @@ special_moves:
 | **`Project: Wall-Maria-Risk`** | Actuarial Ruin Theory & Insurance Loss Modeling | 🟡 *Scouting...* |
 | **`Project: Zen-Portfolio`** | Mean-Variance Optimization & Sharpe Ratio Maximizer | ⚪ *Meditating...* |
 
-<img src="https://githubusercontent.com" width="100%">
-
-### 📊 Power Level & GitHub Telemetry
-
-<div align="center">
-  <img height="180em" src="https://vercel.app" />
-  <img height="180em" src="https://vercel.app" />
-</div>
-
-<div align="center">
-  <img src="https://herokuapp.com" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://vercel.app" width="100%" />
-</div>
+![End of File](https://hit.yhype.me/github/profile?account_id=100920332)
