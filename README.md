@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://giphy.com" width="100%" alt="Goku Ultra Instinct Banner" />
+  <img src="IMG-20261201-WA0000.jpg" width="100%" alt="Goku Ultra Instinct Banner" />
 
   <h1>
     <a href="https://git.io">
