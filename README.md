@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="Goku Banner.jpg" width="100%" alt="Goku Ultra Instinct Banner" />
+  <img src="Kaiju banner.jpg" width="100%" alt="Goku Ultra Instinct Banner" />
 
   <h1>
     <a href="https://git.io">
@@ -8,11 +8,9 @@
     </a>
   </h1>
 
-  <p>
-    <img src="https://komarev.com" alt="Profile Views" />
-    <img src="https://shields.io" alt="Focus" />
-    <img src="https://shields.io" alt="Status" />
-  </p>
+```markdown
+![](https://komarev.com/ghpvc/?username=FlagrantBug)
+```
 
   <br/>
 
