@@ -1,4 +1,4 @@
-### Hi, I'm k 👋
+### Hi, I'm ColorBlind 👋
 
 I'm a final-year **BSc Statistics** student building data science and machine learning solutions grounded in statistical rigor. I bridge mathematical theory—probability, inference, and experimental design—with clean production code in **Python** and **R**.
 
