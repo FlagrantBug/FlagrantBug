@@ -21,4 +21,4 @@ I'm a final-year **BSc Statistics** student building data science and machine le
 #### 📈 Currently Working On
 - Translating classical statistical estimators (MLE, Method of Moments) into modular Python & R scripts.
 - Building an end-to-end [Churn / Credit / Demand] prediction pipeline with full model diagnostics.
-- 📫 Reach me at: **[your.email@example.com]** | **[LinkedIn](https://linkedin.com)**
+- 📫 Reach me at: **[Gmail](paulkunal196@gmail.com)** | **[LinkedIn](https://www.linkedin.com/in/kunal-paul196?utm_source=share_via&utm_content=profile&utm_medium=member_android)**
