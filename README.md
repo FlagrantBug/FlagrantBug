@@ -1,84 +1,24 @@
-<div align="center">
+### Hi, I'm k 👋
 
-  <img src="Kaiju banner.jpg" width="100%" alt="Goku Ultra Instinct Banner" />
+I'm a final-year **BSc Statistics** student building data science and machine learning solutions grounded in statistical rigor. I bridge mathematical theory—probability, inference, and experimental design—with clean production code in **Python** and **R**.
 
+---
 
-![](https://komarev.com/ghpvc/?username=FlagrantBug&color=blueviolet)
-![](https://img.shields.io/badge/irony-is-brightgreen)
-![](https://img.shields.io/badge/just-hands-red)
+#### 🛠️ Tech Stack & Statistical Toolkit
+- **Languages:** Python (`pandas`, `numpy`, `scipy`, `scikit-learn`), R (`tidyverse`, `ggplot2`, `caret`), SQL
+- **Statistical Methods:** Hypothesis Testing, A/B Testing, Regression Modeling, Bayesian Inference, Time Series, Monte Carlo Simulation
+- **Tools:** Git, Jupyter, RStudio, Quarto/RMarkdown
 
-  <br/>
+---
 
-  > *"Power comes in response to a need, not a desire. You have to create that need."* — **Son Goku** 🐉
-  >
-  > *"If you win, you live. If you lose, you die. If you don't fight, you can't win!"* — **Eren Yeager** ⚔️
+#### 📌 Featured Work
+1. **[stat-foundations-py-r](https://github.com)** — Side-by-side implementations of core statistical theorems, simulations, and hypothesis tests in Python and R.
+2. **[ml-from-scratch-stat](https://github.com)** — Machine learning algorithms (OLS, Logistic Regression, Naive Bayes, K-Means) derived mathematically and coded from scratch using NumPy.
+3. **[end-to-end-ds-portfolio](https://github.com)** — End-to-end predictive modeling project featuring statistical feature selection, cross-validation, and business impact evaluation.
 
-</div>
+---
 
-### 🧘‍♂️ The Zen Dojo (About Me)
-
-```yaml
-name: "FlagrantBug"
-role: "Quantitative Finance & Actuarial Enthusiast"
-current_arc: "Building foundational models & sharpening mathematical blades"
-philosophy: "Find Zen in the noise; price the unpriceable."
-special_moves:
-  - Stochastic Calculus & Brownian Motion 🌊
-  - Risk Modeling & Survival Analysis 🛡️
-  - Algorithmic Trading & Monte Carlo Simulations 🎲
-```
-
-<table>
-  <tr>
-    <td width="60%">
-      <h3>⚔️ Current Quest Log</h3>
-      <ul>
-        <li>🐉 <b>Gathering the Dragon Balls:</b> Mastering Python, PowerBi, and Excel for high-frequency data and actuarial risk tables.</li>
-        <li>🧱 <b>Beyond the Walls:</b> Exploring derivatives pricing, Black-Scholes, and mortality modeling.</li>
-        <li>🍵 <b>Zen State:</b> Maintaining calm under market volatility and exam pressure.</li>
-        <li>🚀 <b>Coming Soon:</b> Repositories currently incubating in the Hyperbolic Time Chamber. Stay tuned!</li>
-      </ul>
-    </td>
-    <td width="40%" align="center">
-      <img src="Goku Banner.jpg" width="100%" alt="Attack on Titan Survey Corps" />
-      <br/>
-      <sub><i>"Dedicate your heart to the data!"</i></sub>
-    </td>
-  </tr>
-</table>
-
-<!--> <img src="" width="100%">
-
-### 🛠️ Arsenal & Tech Stack
-
-<div align="center">
-  
-  **Languages & Core** <br/>
-  ![Python](https://jsdelivr.net)
-  ![C++](https://shields.io)
-  ![R](https://shields.io)
-  ![SQL](https://shields.io)
-  ![LaTeX](https://shields.io)
-
-  **Quant & Actuarial Weapons** <br/>
-  ![NumPy](https://shields.io)
-  ![Pandas](https://shields.io)
-  ![SciPy](https://shields.io)
-  ![Jupyter](https://shields.io)
-  ![Excel](https://shields.io)
-
-</div>
-
-<br/>
-
-### 🔮 Upcoming Expeditions (Projects Pipeline)
-
-> *The repositories are currently sealed. They will be unleashed once their power levels exceed 9000.*
-
-| Project Codename | Domain | Status |
-| :--- | :--- | :--- |
-| **`Project: Shenron-Pricer`** | Monte Carlo Option Pricing & Greeks Visualizer | 🟡 *Charging Ki...* |
-| **`Project: Wall-Maria-Risk`** | Actuarial Ruin Theory & Insurance Loss Modeling | 🟡 *Scouting...* |
-| **`Project: Zen-Portfolio`** | Mean-Variance Optimization & Sharpe Ratio Maximizer | ⚪ *Meditating...* |
-
-![End of File](https://hit.yhype.me/github/profile?account_id=100920332)
+#### 📈 Currently Working On
+- Translating classical statistical estimators (MLE, Method of Moments) into modular Python & R scripts.
+- Building an end-to-end [Churn / Credit / Demand] prediction pipeline with full model diagnostics.
+- 📫 Reach me at: **[your.email@example.com]** | **[LinkedIn](https://linkedin.com)**
