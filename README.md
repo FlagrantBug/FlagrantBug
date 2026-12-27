@@ -29,6 +29,6 @@ I'm a final-year **BSc Statistics** student building data science and machine le
 </picture>
 
 <p align="center">
-  <img src="https://githubusercontent.com" alt="3D Skyline" />
+  <img src="https://github.com/FlagrantBug/FlagrantBug/blob/main/profile-3d-contrib/profile-south-season-animate.svg" alt="3D Skyline" /> 
 </p>
 
