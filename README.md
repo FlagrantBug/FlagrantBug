@@ -25,7 +25,7 @@ I'm a final-year **BSc Statistics** student building data science and machine le
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="github-contribution-animation-dark.svg" />
-  <img alt="Contribution Animation" src="github-contribution-animation.svg" />
+  <img alt="Contribution Animation" src="https://github.com/FlagrantBug/FlagrantBug/blob/main/profile-3d-contrib/contributions.png" />
 </picture>
 
 <p align="center">
