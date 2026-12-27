@@ -24,7 +24,6 @@ I'm a final-year **BSc Statistics** student building data science and machine le
 - 📫 Reach me at: **[Gmail](paulkunal196@gmail.com)** | **[LinkedIn](https://www.linkedin.com/in/kunal-paul196?utm_source=share_via&utm_content=profile&utm_medium=member_android)**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="github-contribution-animation-dark.svg" />
   <img alt="Contribution Animation" src="https://github.com/FlagrantBug/FlagrantBug/blob/main/profile-3d-contrib/contributions.png" />
 </picture>
 
