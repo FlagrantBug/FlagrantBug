@@ -27,3 +27,8 @@ I'm a final-year **BSc Statistics** student building data science and machine le
   <source media="(prefers-color-scheme: dark)" srcset="github-contribution-animation-dark.svg" />
   <img alt="Contribution Animation" src="github-contribution-animation.svg" />
 </picture>
+
+<p align="center">
+  <img src="https://githubusercontent.com" alt="3D Skyline" />
+</p>
+
